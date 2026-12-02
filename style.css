@@ -186,11 +186,6 @@ a.tag:hover { color: var(--accent); border-color: var(--accent); text-decoration
 }
 .card p { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
 
-/* Skills */
-.skills { display: grid; grid-template-columns: 110px 1fr; gap: 6px 16px; margin: 0; font-size: 15px; }
-.skills dt { color: var(--muted); font-size: 14px; }
-.skills dd { margin: 0; }
-
 /* Placeholders: delete the class (or the element) once filled in */
 .placeholder { color: var(--placeholder); background: var(--placeholder-bg); border-radius: 4px; padding: 0 4px; }
 li.placeholder { background: none; padding: 0; }
@@ -215,8 +210,6 @@ li.placeholder { background: none; padding: 0; }
   .news li, .pub { grid-template-columns: 1fr; gap: 2px; }
   .pub { gap: 8px; }
   .cards { grid-template-columns: 1fr; }
-  .skills { grid-template-columns: 1fr; gap: 0; }
-  .skills dd { margin-bottom: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
