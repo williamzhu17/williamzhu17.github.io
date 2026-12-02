@@ -28,8 +28,8 @@
     <div class="wrap topbar-inner">
       <a class="brand" href="#top">William Zhu</a>
       <nav class="nav" aria-label="Sections">
-        <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
@@ -79,34 +79,47 @@
       </div>
     </section>
 
-    <!-- ============ NEWS ============ -->
-    <section id="news">
-      <h2>News</h2>
-      <ul class="news">
-        <li><span class="date">Jun 2026</span><span>Presented our work at <strong>YArch '26</strong>, co-located with ISCA '26.</span></li>
-        <li><span class="date">Jun 2026</span><span>Joined <strong>NVIDIA</strong> as an ASIC Design Engineer Intern (Interconnect).</span></li>
-        <li><span class="date">Jun 2026</span><span>Graduated with a B.S. in Computer Science from Stanford.</span></li>
-        <li><span class="date">Jun 2025</span><span>Joined <strong>Arm</strong> as an RTL Design Intern in Austin, TX.</span></li>
-      </ul>
-    </section>
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience">
+      <h2>Experience</h2>
 
-    <!-- ============ PUBLICATIONS ============ -->
-    <section id="publications">
-      <h2>Publications</h2>
-      <article class="pub">
-        <div class="pub-venue">YArch '26</div>
-        <div class="pub-body">
-          <h3 class="pub-title"><span class="placeholder">[Paper Title]</span></h3>
-          <p class="pub-authors"><strong>William Zhu</strong>, <span class="placeholder">[Co-authors]</span></p>
-          <p class="pub-meta">Young Architect Workshop (YArch), co-located with ISCA 2026</p>
-          <div class="pub-links">
-            <a href="#" class="tag">PDF</a>
-            <a href="#" class="tag">Slides</a>
-            <a href="#" class="tag">Poster</a>
-            <a href="#" class="tag">BibTeX</a>
-          </div>
+      <article class="item">
+        <div class="item-head">
+          <h3>NVIDIA <span class="role">· ASIC Design Engineer Intern</span></h3>
+          <span class="date">Jun – Sep 2026</span>
         </div>
+        <p class="item-sub">Santa Clara, CA</p>
+        <p class="item-desc">Worked on the RTL and performance modeling of a reusable interconnect switch, adding reliability features and tuning how traffic is steered to improve bandwidth.</p>
       </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Arm <span class="role">· RTL Design Intern</span></h3>
+          <span class="date">Jun – Sep 2025</span>
+        </div>
+        <p class="item-sub">Austin, TX</p>
+        <p class="item-desc">Designed RTL for Arm's CXL interconnect, adding performance monitoring and support for encrypted, secure memory traffic.</p>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Silimate <span class="role">· EDA Software Intern</span></h3>
+          <span class="date">Mar – Jun 2025</span>
+        </div>
+        <p class="item-sub">Mountain View, CA</p>
+        <p class="item-desc">Built machine-learning and tooling infrastructure, improving power, performance, and area (PPA) prediction and connecting design tools to an AI agent for RTL.</p>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Seagate Technology <span class="role">· FPGA Engineer Intern</span></h3>
+          <span class="date">Jul – Sep 2024</span>
+        </div>
+        <p class="item-sub">Longmont, CO</p>
+        <p class="item-desc">Designed and verified a NAND flash controller on an FPGA, from SystemVerilog RTL design through UVM verification and timing closure.</p>
+      </article>
+
+      <!-- Copy an <article class="item"> block above to add more roles -->
     </section>
 
     <!-- ============ RESEARCH ============ -->
@@ -118,12 +131,24 @@
           <h3>Formal Security Contracts for Speculative Processors</h3>
           <span class="date">Sep 2025 – Present</span>
         </div>
-        <p class="item-sub">Stanford School of Engineering · Advisor: <span class="placeholder">[Advisor Name]</span></p>
+        <p class="item-sub">Stanford School of Engineering · Advisor: Caroline Trippel</p>
         <ul>
           <li>Developing formal tools that generate security contracts capturing a processor's speculative behavior.</li>
-          <li>Presented this work at the YArch '26 workshop co-located with ISCA '26.</li>
-          <li class="placeholder">[Add details: methodology, tools (e.g. JasperGold / SVA), processors evaluated, results.]</li>
+          <li>Built SynthEC, which uses model checking and symbolic information flow tracking to find the instructions that trigger transient execution, along with their transient windows and control-flow targets.</li>
+          <li>Generated preliminary execution contracts for the open-source CVA6 and RSD RISC-V processors.</li>
         </ul>
+        <div class="paper">
+          <span class="pub-venue">YArch '26</span>
+          <div>
+            <p class="pub-title">Synthesizing Execution Contracts from RTL for Formally Verified Hardware Side-Channel Defenses</p>
+            <p class="pub-authors">Xiaofu (Kaia) Li*, <strong>William Zhu*</strong>, Samantha Archer, Caroline Trippel</p>
+            <p class="pub-meta">Young Architects Workshop, co-located with ISCA 2026 · *equal contribution</p>
+            <div class="pub-links">
+              <a href="assets/YArch26_SynthEC.pdf" class="tag" target="_blank" rel="noopener">Paper</a>
+              <a href="assets/SynthEC_Yarch_poster.pdf" class="tag" target="_blank" rel="noopener">Poster</a>
+            </div>
+          </div>
+        </div>
       </article>
 
       <article class="item">
@@ -138,64 +163,6 @@
           <li class="placeholder">[Add details or links to papers / code.]</li>
         </ul>
       </article>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section id="experience">
-      <h2>Experience</h2>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>NVIDIA <span class="role">· ASIC Design Engineer Intern, Interconnect</span></h3>
-          <span class="date">Jun – Sep 2026</span>
-        </div>
-        <p class="item-sub">Santa Clara, CA</p>
-        <ul>
-          <li>Implemented parity and data-bus inversion features for a reusable interconnect switch.</li>
-          <li>Modeled topology performance and generated statistics to guide microarchitectural decisions.</li>
-          <li>Identified switch steering inefficiencies and authored fixes to increase bandwidth and utilization.</li>
-        </ul>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Arm <span class="role">· RTL Design Intern, Interconnect</span></h3>
-          <span class="date">Jun – Sep 2025</span>
-        </div>
-        <p class="item-sub">Austin, TX</p>
-        <ul>
-          <li>Designed PMUs for a CXL message packer, tracking stalled/skipped messages and packing efficiency.</li>
-          <li>Extended the CXL implementation to support TSP encryption by adding CKID fields, enabling secure key transport.</li>
-          <li>Analyzed and generated distributions of RN→HN and HN→SN SAM mappings on a given topology.</li>
-        </ul>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Silimate <span class="role">· EDA Software Intern</span></h3>
-          <span class="date">Mar – Jun 2025</span>
-        </div>
-        <p class="item-sub">Mountain View, CA</p>
-        <ul>
-          <li>Applied machine-learning models to PPA prediction tools, boosting prediction correlation by 20%.</li>
-          <li>Built a Python MCP server enabling waveform parsing and PPA tool invocation for an agentic RTL model.</li>
-        </ul>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Seagate Technology <span class="role">· FPGA Engineer Intern</span></h3>
-          <span class="date">Jul – Sep 2024</span>
-        </div>
-        <p class="item-sub">Longmont, CO</p>
-        <ul>
-          <li>Designed and implemented a NAND flash controller in SystemVerilog on an AMD FPGA board.</li>
-          <li>Developed UVM test sequences and configured Synopsys Flash VIP to validate ONFI protocol compliance.</li>
-          <li>Performed timing analysis, found a bottleneck, and implemented a fix that increased clock speed by 10%.</li>
-        </ul>
-      </article>
-
-      <!-- Copy an <article class="item"> block above to add more roles -->
     </section>
 
     <!-- ============ PROJECTS ============ -->
@@ -218,9 +185,23 @@
     <!-- ============ TEACHING / ACTIVITIES (optional) ============ -->
     <section id="teaching">
       <h2>Teaching &amp; Service</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>EE 108 <span class="role">· Digital System Design</span></h3>
+        </div>
+        <p class="item-desc">Head TA · Fall 2025, Fall 2026</p>
+        <p class="item-desc">TA · Winter 2024, Fall 2024</p>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>EE 180 <span class="role">· Digital Systems Architecture</span></h3>
+        </div>
+        <p class="item-desc">TA · Winter 2025</p>
+      </article>
+
       <ul class="plain">
-        <li class="placeholder">[Course Assistant, EE/CS ___ · Quarter Year]</li>
-        <li class="placeholder">[Clubs, mentoring, reviewing, awards, etc.]</li>
+        <li class="placeholder">[Service: clubs, mentoring, reviewing, awards, etc.]</li>
       </ul>
     </section>
 
