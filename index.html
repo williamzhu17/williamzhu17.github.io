@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>William Zhu</title>
+  <meta name="description" content="William Zhu — M.S. Electrical Engineering student at Stanford working on computer architecture, hardware security, and digital design." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Set theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">William Zhu</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- ============ INTRO ============ -->
+    <section class="intro">
+      <div class="intro-head">
+        <div>
+          <h1>William Zhu</h1>
+          <p class="tagline">M.S. Electrical Engineering @ Stanford · Computer Architecture &amp; Digital Design</p>
+        </div>
+        <!-- PHOTO: save your picture as assets/headshot.jpg, then replace the <div> below with:
+        <img class="headshot" src="assets/headshot.jpg" alt="William Zhu" width="128" height="128" />
+        -->
+        <div class="headshot headshot-placeholder" role="img" aria-label="Photo placeholder">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          <span>Photo</span>
+        </div>
+      </div>
+
+      <p>
+        I'm a master's student in Electrical Engineering at Stanford University, where I also received my
+        B.S. in Computer Science. My research focuses on formal methods for hardware security, building tools that
+        generate security contracts capturing a processor's speculative behavior.
+      </p>
+      <p>
+        In industry, I've worked on interconnect design at <strong>NVIDIA</strong> and <strong>Arm</strong>,
+        EDA software at <strong>Silimate</strong>, and FPGA development at <strong>Seagate</strong>.
+        <span class="placeholder">[Add a sentence about your interests / what you're looking for next.]</span>
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="assets/William_Zhu_Resume.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+          Download Resume
+        </a>
+        <a class="btn" href="mailto:wzhu17@stanford.edu">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/williammzhu/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/williamzhu17" target="_blank" rel="noopener">GitHub</a>
+        <!-- <a class="btn" href="https://scholar.google.com/..." target="_blank" rel="noopener">Scholar</a> -->
+      </div>
+    </section>
+
+    <!-- ============ NEWS ============ -->
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><span class="date">Jun 2026</span><span>Presented our work at <strong>YArch '26</strong>, co-located with ISCA '26.</span></li>
+        <li><span class="date">Jun 2026</span><span>Joined <strong>NVIDIA</strong> as an ASIC Design Engineer Intern (Interconnect).</span></li>
+        <li><span class="date">Jun 2026</span><span>Graduated with a B.S. in Computer Science from Stanford.</span></li>
+        <li><span class="date">Jun 2025</span><span>Joined <strong>Arm</strong> as an RTL Design Intern in Austin, TX.</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <article class="pub">
+        <div class="pub-venue">YArch '26</div>
+        <div class="pub-body">
+          <h3 class="pub-title"><span class="placeholder">[Paper Title]</span></h3>
+          <p class="pub-authors"><strong>William Zhu</strong>, <span class="placeholder">[Co-authors]</span></p>
+          <p class="pub-meta">Young Architect Workshop (YArch), co-located with ISCA 2026</p>
+          <div class="pub-links">
+            <a href="#" class="tag">PDF</a>
+            <a href="#" class="tag">Slides</a>
+            <a href="#" class="tag">Poster</a>
+            <a href="#" class="tag">BibTeX</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section id="research">
+      <h2>Research</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Formal Security Contracts for Speculative Processors</h3>
+          <span class="date">Sep 2025 – Present</span>
+        </div>
+        <p class="item-sub">Stanford School of Engineering · Advisor: <span class="placeholder">[Advisor Name]</span></p>
+        <ul>
+          <li>Developing formal tools that generate security contracts capturing a processor's speculative behavior.</li>
+          <li>Presented this work at the YArch '26 workshop co-located with ISCA '26.</li>
+          <li class="placeholder">[Add details: methodology, tools (e.g. JasperGold / SVA), processors evaluated, results.]</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>LLM-Assisted RTL Generation</h3>
+          <span class="date">Apr 2024 – Jun 2025</span>
+        </div>
+        <p class="item-sub">Stanford School of Engineering · Advisor: <span class="placeholder">[Advisor Name]</span></p>
+        <ul>
+          <li>Built frameworks to interface with LLMs to generate accurate, bug-free RTL designs.</li>
+          <li>Used the flow to design a configurable systolic array, posit-based multiply units, non-linear functions, and memory buffers for a neural network accelerator.</li>
+          <li class="placeholder">[Add details or links to papers / code.]</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>NVIDIA <span class="role">· ASIC Design Engineer Intern, Interconnect</span></h3>
+          <span class="date">Jun – Sep 2026</span>
+        </div>
+        <p class="item-sub">Santa Clara, CA</p>
+        <ul>
+          <li>Implemented parity and data-bus inversion features for a reusable interconnect switch.</li>
+          <li>Modeled topology performance and generated statistics to guide microarchitectural decisions.</li>
+          <li>Identified switch steering inefficiencies and authored fixes to increase bandwidth and utilization.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Arm <span class="role">· RTL Design Intern, Interconnect</span></h3>
+          <span class="date">Jun – Sep 2025</span>
+        </div>
+        <p class="item-sub">Austin, TX</p>
+        <ul>
+          <li>Designed PMUs for a CXL message packer, tracking stalled/skipped messages and packing efficiency.</li>
+          <li>Extended the CXL implementation to support TSP encryption by adding CKID fields, enabling secure key transport.</li>
+          <li>Analyzed and generated distributions of RN→HN and HN→SN SAM mappings on a given topology.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Silimate <span class="role">· EDA Software Intern</span></h3>
+          <span class="date">Mar – Jun 2025</span>
+        </div>
+        <p class="item-sub">Mountain View, CA</p>
+        <ul>
+          <li>Applied machine-learning models to PPA prediction tools, boosting prediction correlation by 20%.</li>
+          <li>Built a Python MCP server enabling waveform parsing and PPA tool invocation for an agentic RTL model.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Seagate Technology <span class="role">· FPGA Engineer Intern</span></h3>
+          <span class="date">Jul – Sep 2024</span>
+        </div>
+        <p class="item-sub">Longmont, CO</p>
+        <ul>
+          <li>Designed and implemented a NAND flash controller in SystemVerilog on an AMD FPGA board.</li>
+          <li>Developed UVM test sequences and configured Synopsys Flash VIP to validate ONFI protocol compliance.</li>
+          <li>Performed timing analysis, found a bottleneck, and implemented a fix that increased clock speed by 10%.</li>
+        </ul>
+      </article>
+
+      <!-- Copy an <article class="item"> block above to add more roles -->
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3><span class="placeholder">[Project Name]</span></h3>
+          <p class="placeholder">[One or two sentences on what it is and what you built.]</p>
+          <div class="pub-links"><span class="tag tag-muted">SystemVerilog</span><a href="#" class="tag">Code</a></div>
+        </article>
+        <article class="card">
+          <h3><span class="placeholder">[Project Name]</span></h3>
+          <p class="placeholder">[e.g. a class project from VLSI, Digital Systems, or Computer Architecture.]</p>
+          <div class="pub-links"><span class="tag tag-muted">Python</span><a href="#" class="tag">Code</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TEACHING / ACTIVITIES (optional) ============ -->
+    <section id="teaching">
+      <h2>Teaching &amp; Service</h2>
+      <ul class="plain">
+        <li class="placeholder">[Course Assistant, EE/CS ___ · Quarter Year]</li>
+        <li class="placeholder">[Clubs, mentoring, reviewing, awards, etc.]</li>
+      </ul>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education">
+      <h2>Education</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>Stanford University <span class="role">· M.S. Electrical Engineering</span></h3>
+          <span class="date">Expected Jun 2027</span>
+        </div>
+        <p class="item-sub">Coursework: VLSI, Digital Systems, EDA &amp; ML Hardware, Computer Architecture</p>
+      </article>
+      <article class="item">
+        <div class="item-head">
+          <h3>Stanford University <span class="role">· B.S. Computer Science</span></h3>
+          <span class="date">Jun 2026</span>
+        </div>
+        <p class="item-sub"><span class="placeholder">[Track / concentration, honors]</span></p>
+      </article>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>SystemVerilog, Verilog, SVA, Python, C, C++, Perl</dd>
+        <dt>EDA Tools</dt><dd>VCS, Verdi, Design Compiler, JasperGold, Vivado</dd>
+        <dt>Protocols</dt><dd>AXI, CHI, CXL, NAND Flash (ONFI)</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year">2026</span> William Zhu</span>
+    <span>Last updated Dec 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
