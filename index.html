@@ -6,7 +6,7 @@
   <title>William Zhu</title>
   <meta name="description" content="William Zhu — M.S. Electrical Engineering student at Stanford working on computer architecture, hardware security, and digital design." />
   <meta name="color-scheme" content="light dark" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
 
   <!-- Set theme before paint to avoid a flash -->
   <script>
@@ -47,13 +47,7 @@
           <h1>William Zhu</h1>
           <p class="tagline">M.S. Electrical Engineering @ Stanford · Computer Architecture &amp; Digital Design</p>
         </div>
-        <!-- PHOTO: save your picture as assets/headshot.jpg, then replace the <div> below with:
-        <img class="headshot" src="assets/headshot.jpg" alt="William Zhu" width="128" height="128" />
-        -->
-        <div class="headshot headshot-placeholder" role="img" aria-label="Photo placeholder">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
-          <span>Photo</span>
-        </div>
+        <img class="headshot" src="assets/img/headshot.jpg" alt="William Zhu" width="128" height="128" />
       </div>
 
       <p>
@@ -68,7 +62,7 @@
       </p>
 
       <div class="actions">
-        <a class="btn btn-primary" href="assets/William_Zhu_Resume.pdf" download>
+        <a class="btn btn-primary" href="assets/docs/william-zhu-resume.pdf" download="William_Zhu_Resume.pdf">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
           Download Resume
         </a>
@@ -134,8 +128,6 @@
         <p class="item-sub">Stanford School of Engineering · Advisor: Caroline Trippel</p>
         <ul>
           <li>Developing formal tools that generate security contracts capturing a processor's speculative behavior.</li>
-          <li>Built SynthEC, which uses model checking and symbolic information flow tracking to find the instructions that trigger transient execution, along with their transient windows and control-flow targets.</li>
-          <li>Generated preliminary execution contracts for the open-source CVA6 and RSD RISC-V processors.</li>
         </ul>
         <div class="paper">
           <span class="pub-venue">YArch '26</span>
@@ -144,8 +136,8 @@
             <p class="pub-authors">Xiaofu (Kaia) Li*, <strong>William Zhu*</strong>, Samantha Archer, Caroline Trippel</p>
             <p class="pub-meta">Young Architects Workshop, co-located with ISCA 2026 · *equal contribution</p>
             <div class="pub-links">
-              <a href="assets/YArch26_SynthEC.pdf" class="tag" target="_blank" rel="noopener">Paper</a>
-              <a href="assets/SynthEC_Yarch_poster.pdf" class="tag" target="_blank" rel="noopener">Poster</a>
+              <a href="assets/papers/synthec-yarch26-paper.pdf" class="tag" target="_blank" rel="noopener">Paper</a>
+              <a href="assets/papers/synthec-yarch26-poster.pdf" class="tag" target="_blank" rel="noopener">Poster</a>
             </div>
           </div>
         </div>
@@ -156,11 +148,10 @@
           <h3>LLM-Assisted RTL Generation</h3>
           <span class="date">Apr 2024 – Jun 2025</span>
         </div>
-        <p class="item-sub">Stanford School of Engineering · Advisor: <span class="placeholder">[Advisor Name]</span></p>
+        <p class="item-sub">Stanford School of Engineering · Advisor: Subhasish Mitra</p>
         <ul>
           <li>Built frameworks to interface with LLMs to generate accurate, bug-free RTL designs.</li>
           <li>Used the flow to design a configurable systolic array, posit-based multiply units, non-linear functions, and memory buffers for a neural network accelerator.</li>
-          <li class="placeholder">[Add details or links to papers / code.]</li>
         </ul>
       </article>
     </section>
@@ -182,9 +173,9 @@
       </div>
     </section>
 
-    <!-- ============ TEACHING / ACTIVITIES (optional) ============ -->
+    <!-- ============ TEACHING ============ -->
     <section id="teaching">
-      <h2>Teaching &amp; Service</h2>
+      <h2>Teaching</h2>
       <article class="item">
         <div class="item-head">
           <h3>EE 108 <span class="role">· Digital System Design</span></h3>
@@ -200,9 +191,6 @@
         <p class="item-desc">TA · Winter 2025</p>
       </article>
 
-      <ul class="plain">
-        <li class="placeholder">[Service: clubs, mentoring, reviewing, awards, etc.]</li>
-      </ul>
     </section>
 
     <!-- ============ EDUCATION ============ -->
@@ -213,15 +201,16 @@
           <h3>Stanford University <span class="role">· M.S. Electrical Engineering</span></h3>
           <span class="date">Expected Jun 2027</span>
         </div>
-        <p class="item-sub">Coursework: VLSI, Digital Systems, EDA &amp; ML Hardware, Computer Architecture</p>
+        <p class="item-sub">Software and Hardware Systems track</p>
       </article>
       <article class="item">
         <div class="item-head">
           <h3>Stanford University <span class="role">· B.S. Computer Science</span></h3>
           <span class="date">Jun 2026</span>
         </div>
-        <p class="item-sub"><span class="placeholder">[Track / concentration, honors]</span></p>
+        <p class="item-sub">Systems track</p>
       </article>
+      <p class="item-desc coursework"><span class="label">Relevant coursework</span> VLSI, Digital Systems, EDA &amp; ML Hardware, Computer Architecture</p>
     </section>
   </main>
 
