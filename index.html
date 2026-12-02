@@ -28,9 +28,9 @@
     <div class="wrap topbar-inner">
       <a class="brand" href="#top">William Zhu</a>
       <nav class="nav" aria-label="Sections">
-        <a href="#experience">Experience</a>
         <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#teaching">Teaching</a>
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -45,20 +45,19 @@
       <div class="intro-head">
         <div>
           <h1>William Zhu</h1>
-          <p class="tagline">M.S. Electrical Engineering @ Stanford · Computer Architecture &amp; Digital Design</p>
+          <p class="tagline">M.S. Electrical Engineering @ Stanford · Formal Verification &amp; Computer Architecture</p>
         </div>
         <img class="headshot" src="assets/img/headshot.jpg" alt="William Zhu" width="128" height="128" />
       </div>
 
       <p>
         I'm a master's student in Electrical Engineering at Stanford University, where I also received my
-        B.S. in Computer Science. My research focuses on formal methods for hardware security, building tools that
-        generate security contracts capturing a processor's speculative behavior.
+        B.S. in Computer Science. My research focuses on formal methods for hardware verification. I'm currently
+        working on formal tools for hardware security.
       </p>
       <p>
-        In industry, I've worked on interconnect design at <strong>NVIDIA</strong> and <strong>Arm</strong>,
-        EDA software at <strong>Silimate</strong>, and FPGA development at <strong>Seagate</strong>.
-        <span class="placeholder">[Add a sentence about your interests / what you're looking for next.]</span>
+        In industry, I've worked on interconnect design at NVIDIA and Arm, EDA software at Silimate, and FPGA
+        development at Seagate.
       </p>
 
       <div class="actions">
@@ -71,49 +70,6 @@
         <a class="btn" href="https://github.com/williamzhu17" target="_blank" rel="noopener">GitHub</a>
         <!-- <a class="btn" href="https://scholar.google.com/..." target="_blank" rel="noopener">Scholar</a> -->
       </div>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section id="experience">
-      <h2>Experience</h2>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>NVIDIA <span class="role">· ASIC Design Engineer Intern</span></h3>
-          <span class="date">Jun – Sep 2026</span>
-        </div>
-        <p class="item-sub">Santa Clara, CA</p>
-        <p class="item-desc">Worked on the RTL and performance modeling of a reusable interconnect switch, adding reliability features and tuning how traffic is steered to improve bandwidth.</p>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Arm <span class="role">· RTL Design Intern</span></h3>
-          <span class="date">Jun – Sep 2025</span>
-        </div>
-        <p class="item-sub">Austin, TX</p>
-        <p class="item-desc">Designed RTL for Arm's CXL interconnect, adding performance monitoring and support for encrypted, secure memory traffic.</p>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Silimate <span class="role">· EDA Software Intern</span></h3>
-          <span class="date">Mar – Jun 2025</span>
-        </div>
-        <p class="item-sub">Mountain View, CA</p>
-        <p class="item-desc">Built machine-learning and tooling infrastructure, improving power, performance, and area (PPA) prediction and connecting design tools to an AI agent for RTL.</p>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Seagate Technology <span class="role">· FPGA Engineer Intern</span></h3>
-          <span class="date">Jul – Sep 2024</span>
-        </div>
-        <p class="item-sub">Longmont, CO</p>
-        <p class="item-desc">Designed and verified a NAND flash controller on an FPGA, from SystemVerilog RTL design through UVM verification and timing closure.</p>
-      </article>
-
-      <!-- Copy an <article class="item"> block above to add more roles -->
     </section>
 
     <!-- ============ RESEARCH ============ -->
@@ -145,32 +101,58 @@
 
       <article class="item">
         <div class="item-head">
-          <h3>LLM-Assisted RTL Generation</h3>
+          <h3>Formally Verified RTL Generation with LLMs</h3>
           <span class="date">Apr 2024 – Jun 2025</span>
         </div>
         <p class="item-sub">Stanford School of Engineering · Advisor: Subhasish Mitra</p>
         <ul>
-          <li>Built frameworks to interface with LLMs to generate accurate, bug-free RTL designs.</li>
+          <li>Built frameworks to generate RTL designs with LLMs, using formal verification to find and fix bugs in the generated designs.</li>
           <li>Used the flow to design a configurable systolic array, posit-based multiply units, non-linear functions, and memory buffers for a neural network accelerator.</li>
         </ul>
       </article>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="cards">
-        <article class="card">
-          <h3><span class="placeholder">[Project Name]</span></h3>
-          <p class="placeholder">[One or two sentences on what it is and what you built.]</p>
-          <div class="pub-links"><span class="tag tag-muted">SystemVerilog</span><a href="#" class="tag">Code</a></div>
-        </article>
-        <article class="card">
-          <h3><span class="placeholder">[Project Name]</span></h3>
-          <p class="placeholder">[e.g. a class project from VLSI, Digital Systems, or Computer Architecture.]</p>
-          <div class="pub-links"><span class="tag tag-muted">Python</span><a href="#" class="tag">Code</a></div>
-        </article>
-      </div>
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>NVIDIA <span class="role">· ASIC Design Engineer Intern</span></h3>
+          <span class="date">Jun – Sep 2026</span>
+        </div>
+        <p class="item-sub">Santa Clara, CA</p>
+        <p class="item-desc">Worked on design and performance verification for a reusable interconnect switch, adding reliability features and modeling topology performance to find and fix bandwidth bottlenecks.</p>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Arm <span class="role">· RTL Design Intern</span></h3>
+          <span class="date">Jun – Sep 2025</span>
+        </div>
+        <p class="item-sub">Austin, TX</p>
+        <p class="item-desc">Designed RTL for Arm's CXL interconnect, adding performance monitoring and support for encrypted, secure memory traffic.</p>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Silimate <span class="role">· EDA Software Intern</span></h3>
+          <span class="date">Mar – Jun 2025</span>
+        </div>
+        <p class="item-sub">Mountain View, CA</p>
+        <p class="item-desc">Built machine-learning and tooling infrastructure, improving power, performance, and area (PPA) prediction and connecting design tools to an AI agent for RTL.</p>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Seagate Technology <span class="role">· FPGA Engineer Intern</span></h3>
+          <span class="date">Jul – Sep 2024</span>
+        </div>
+        <p class="item-sub">Longmont, CO</p>
+        <p class="item-desc">Designed and verified a NAND flash controller on an FPGA, from SystemVerilog RTL design through UVM verification and timing closure.</p>
+      </article>
+
+      <!-- Copy an <article class="item"> block above to add more roles -->
     </section>
 
     <!-- ============ TEACHING ============ -->
