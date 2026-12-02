@@ -209,3 +209,4 @@ a.tag:hover { color: var(--accent); border-color: var(--accent); text-decoration
 
 .coursework { margin-top: 20px; color: var(--muted); }
 .coursework .label { display: block; color: var(--text); font-weight: 600; margin-bottom: 2px; }
+.tagline span { white-space: nowrap; }
